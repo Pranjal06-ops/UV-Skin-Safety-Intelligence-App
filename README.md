@@ -25,7 +25,7 @@ This project uses a simplified, transparent model to estimate time-to-burn and S
 
 ---
 
-## Getting started (GitHub-ready)
+## Getting started :
 
 1. **Clone the repo**
 ```bash
