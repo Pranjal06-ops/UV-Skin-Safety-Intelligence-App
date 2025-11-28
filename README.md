@@ -1,4 +1,4 @@
-# UV & Skin Safety Intelligence App
+# UV & Skin Safety Intelligence App 
 
 **React app that provides personalized UV guidance, estimated time-to-burn, and SPF recommendations using OpenWeatherMap data.**
 
